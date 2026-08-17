@@ -1,0 +1,516 @@
+{
+  "golden_set_size": 12,
+  "baseline": {
+    "retriever": "vector-only (E5Embedder + ChromaDB cosine)",
+    "hit@3": 11,
+    "hit@3_pct": 91.7,
+    "p50_ms": 36.8,
+    "results": [
+      {
+        "qid": "Q01",
+        "question": "What is the resolution for ERR-601 Rate Limit Exceeded in CloudDesk?",
+        "expected_chunk_id": "ART-001-table_aware-0007",
+        "retrieved_chunk_ids": [
+          "ART-001-table_aware-0003",
+          "ART-001-table_aware-0000",
+          "ART-001-table_aware-0007"
+        ],
+        "hit": true,
+        "rank": 3,
+        "latency_ms": 83.2,
+        "has_identifier": true,
+        "identifier": "ERR-601"
+      },
+      {
+        "qid": "Q02",
+        "question": "What SDK error code is thrown when the DataStream publish rate limit of 500 messages per second is exceeded, and what is the recommended action?",
+        "expected_chunk_id": "ART-005-table_aware-0019",
+        "retrieved_chunk_ids": [
+          "ART-005-table_aware-0019",
+          "ART-005-table_aware-0013",
+          "ART-005-table_aware-0020"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 56.5,
+        "has_identifier": true,
+        "identifier": "DS-3002"
+      },
+      {
+        "qid": "Q03",
+        "question": "What information must be included when completing the SF-CL-01 claim form?",
+        "expected_chunk_id": "ART-004-table_aware-0019",
+        "retrieved_chunk_ids": [
+          "ART-004-table_aware-0019",
+          "ART-004-table_aware-0000",
+          "ART-004-table_aware-0018"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 36.7,
+        "has_identifier": true,
+        "identifier": "SF-CL-01"
+      },
+      {
+        "qid": "Q04",
+        "question": "What change did amendment A-2025-02 introduce and what was the monthly pricing impact?",
+        "expected_chunk_id": "ART-006-table_aware-0005",
+        "retrieved_chunk_ids": [
+          "ART-006-table_aware-0002",
+          "ART-006-table_aware-0003",
+          "ART-006-table_aware-0004"
+        ],
+        "hit": false,
+        "rank": null,
+        "latency_ms": 35.2,
+        "has_identifier": true,
+        "identifier": "A-2025-02"
+      },
+      {
+        "qid": "Q05",
+        "question": "What is the target first response time and update cadence for a P1 Critical support ticket?",
+        "expected_chunk_id": "ART-001-table_aware-0012",
+        "retrieved_chunk_ids": [
+          "ART-001-table_aware-0012",
+          "ART-001-table_aware-0014",
+          "ART-001-table_aware-0013"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 35.0,
+        "has_identifier": true,
+        "identifier": "P1"
+      },
+      {
+        "qid": "Q06",
+        "question": "How many weeks of parental leave does a Manager receive as primary carer?",
+        "expected_chunk_id": "ART-003-table_aware-0004",
+        "retrieved_chunk_ids": [
+          "ART-003-table_aware-0004",
+          "ART-003-table_aware-0005",
+          "ART-003-table_aware-0002"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 34.6,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q07",
+        "question": "What is the deductible and processing time for a Vehicle Collision claim under SafeGuard Insurance?",
+        "expected_chunk_id": "ART-004-table_aware-0003",
+        "retrieved_chunk_ids": [
+          "ART-004-table_aware-0000",
+          "ART-004-table_aware-0003",
+          "ART-004-table_aware-0006"
+        ],
+        "hit": true,
+        "rank": 2,
+        "latency_ms": 48.0,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q08",
+        "question": "Which pasta shapes are recommended for Carbonara sauce, and is Carbonara vegetarian?",
+        "expected_chunk_id": "ART-002-table_aware-0011",
+        "retrieved_chunk_ids": [
+          "ART-002-table_aware-0011",
+          "ART-002-table_aware-0012",
+          "ART-002-table_aware-0018"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 84.1,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q09",
+        "question": "What is CloudDesk's refund policy for new subscriptions?",
+        "expected_chunk_id": "ART-001-table_aware-0016",
+        "retrieved_chunk_ids": [
+          "ART-001-table_aware-0016",
+          "ART-001-table_aware-0017",
+          "ART-001-table_aware-0000"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 33.9,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q10",
+        "question": "How many days does a party have to remedy a material breach before the contract can be terminated immediately?",
+        "expected_chunk_id": "ART-006-table_aware-0016",
+        "retrieved_chunk_ids": [
+          "ART-006-table_aware-0016",
+          "ART-006-table_aware-0015",
+          "ART-006-table_aware-0018"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 36.7,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q11",
+        "question": "What is the minimum number of on-site days per week required for an Associate under the hybrid work policy?",
+        "expected_chunk_id": "ART-003-table_aware-0009",
+        "retrieved_chunk_ids": [
+          "ART-003-table_aware-0009",
+          "ART-003-table_aware-0008",
+          "ART-003-table_aware-0000"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 41.6,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q12",
+        "question": "What form must an employee submit to raise a formal grievance, and what is the submission deadline?",
+        "expected_chunk_id": "ART-003-table_aware-0018",
+        "retrieved_chunk_ids": [
+          "ART-003-table_aware-0018",
+          "ART-004-table_aware-0018",
+          "ART-003-table_aware-0017"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 36.8,
+        "has_identifier": true,
+        "identifier": "HR-G01"
+      }
+    ]
+  },
+  "failures": [
+    {
+      "qid": "Q04",
+      "question": "What change did amendment A-2025-02 introduce and what was the monthly pricing impact?",
+      "failure_type": "R",
+      "expected_chunk_id": "ART-006-table_aware-0005",
+      "retrieved_chunk_ids": [
+        "ART-006-table_aware-0002",
+        "ART-006-table_aware-0003",
+        "ART-006-table_aware-0004"
+      ],
+      "has_identifier": true,
+      "identifier": "A-2025-02",
+      "evidence": "Expected chunk 'ART-006-table_aware-0005' not in top-3. Got: ['ART-006-table_aware-0002', 'ART-006-table_aware-0003', 'ART-006-table_aware-0004']. Query contains exact identifier 'A-2025-02' \u2014 BM25 keyword match would surface this directly."
+    }
+  ],
+  "failure_tally": {
+    "R": 1,
+    "G": 0,
+    "Not-In-Corpus": 0
+  },
+  "improvement": "BM25 (top-10) + Vector (top-10) \u2192 RRF \u2192 top-3",
+  "improved": {
+    "retriever": "BM25 + Vector \u2192 RRF (same index and embedder)",
+    "hit@3": 12,
+    "hit@3_pct": 100.0,
+    "p50_ms": 37.1,
+    "results": [
+      {
+        "qid": "Q01",
+        "question": "What is the resolution for ERR-601 Rate Limit Exceeded in CloudDesk?",
+        "expected_chunk_id": "ART-001-table_aware-0007",
+        "retrieved_chunk_ids": [
+          "ART-001-table_aware-0007",
+          "ART-001-table_aware-0003",
+          "ART-005-table_aware-0019"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 37.2,
+        "has_identifier": true,
+        "identifier": "ERR-601"
+      },
+      {
+        "qid": "Q02",
+        "question": "What SDK error code is thrown when the DataStream publish rate limit of 500 messages per second is exceeded, and what is the recommended action?",
+        "expected_chunk_id": "ART-005-table_aware-0019",
+        "retrieved_chunk_ids": [
+          "ART-005-table_aware-0019",
+          "ART-005-table_aware-0000",
+          "ART-005-table_aware-0021"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 40.4,
+        "has_identifier": true,
+        "identifier": "DS-3002"
+      },
+      {
+        "qid": "Q03",
+        "question": "What information must be included when completing the SF-CL-01 claim form?",
+        "expected_chunk_id": "ART-004-table_aware-0019",
+        "retrieved_chunk_ids": [
+          "ART-004-table_aware-0019",
+          "ART-003-table_aware-0008",
+          "ART-002-table_aware-0021"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 37.4,
+        "has_identifier": true,
+        "identifier": "SF-CL-01"
+      },
+      {
+        "qid": "Q04",
+        "question": "What change did amendment A-2025-02 introduce and what was the monthly pricing impact?",
+        "expected_chunk_id": "ART-006-table_aware-0005",
+        "retrieved_chunk_ids": [
+          "ART-006-table_aware-0005",
+          "ART-006-table_aware-0002",
+          "ART-006-table_aware-0003"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 35.9,
+        "has_identifier": true,
+        "identifier": "A-2025-02"
+      },
+      {
+        "qid": "Q05",
+        "question": "What is the target first response time and update cadence for a P1 Critical support ticket?",
+        "expected_chunk_id": "ART-001-table_aware-0012",
+        "retrieved_chunk_ids": [
+          "ART-001-table_aware-0012",
+          "ART-001-table_aware-0014",
+          "ART-001-table_aware-0013"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 37.0,
+        "has_identifier": true,
+        "identifier": "P1"
+      },
+      {
+        "qid": "Q06",
+        "question": "How many weeks of parental leave does a Manager receive as primary carer?",
+        "expected_chunk_id": "ART-003-table_aware-0004",
+        "retrieved_chunk_ids": [
+          "ART-003-table_aware-0004",
+          "ART-003-table_aware-0005",
+          "ART-003-table_aware-0002"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 43.3,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q07",
+        "question": "What is the deductible and processing time for a Vehicle Collision claim under SafeGuard Insurance?",
+        "expected_chunk_id": "ART-004-table_aware-0003",
+        "retrieved_chunk_ids": [
+          "ART-004-table_aware-0003",
+          "ART-004-table_aware-0000",
+          "ART-004-table_aware-0019"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 37.0,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q08",
+        "question": "Which pasta shapes are recommended for Carbonara sauce, and is Carbonara vegetarian?",
+        "expected_chunk_id": "ART-002-table_aware-0011",
+        "retrieved_chunk_ids": [
+          "ART-002-table_aware-0011",
+          "ART-002-table_aware-0018",
+          "ART-002-table_aware-0021"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 36.7,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q09",
+        "question": "What is CloudDesk's refund policy for new subscriptions?",
+        "expected_chunk_id": "ART-001-table_aware-0016",
+        "retrieved_chunk_ids": [
+          "ART-001-table_aware-0016",
+          "ART-005-table_aware-0007",
+          "ART-001-table_aware-0017"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 35.7,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q10",
+        "question": "How many days does a party have to remedy a material breach before the contract can be terminated immediately?",
+        "expected_chunk_id": "ART-006-table_aware-0016",
+        "retrieved_chunk_ids": [
+          "ART-006-table_aware-0016",
+          "ART-006-table_aware-0015",
+          "ART-004-table_aware-0018"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 36.9,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q11",
+        "question": "What is the minimum number of on-site days per week required for an Associate under the hybrid work policy?",
+        "expected_chunk_id": "ART-003-table_aware-0009",
+        "retrieved_chunk_ids": [
+          "ART-003-table_aware-0009",
+          "ART-003-table_aware-0008",
+          "ART-003-table_aware-0010"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 38.8,
+        "has_identifier": false,
+        "identifier": ""
+      },
+      {
+        "qid": "Q12",
+        "question": "What form must an employee submit to raise a formal grievance, and what is the submission deadline?",
+        "expected_chunk_id": "ART-003-table_aware-0018",
+        "retrieved_chunk_ids": [
+          "ART-003-table_aware-0018",
+          "ART-004-table_aware-0018",
+          "ART-004-table_aware-0020"
+        ],
+        "hit": true,
+        "rank": 1,
+        "latency_ms": 44.5,
+        "has_identifier": true,
+        "identifier": "HR-G01"
+      }
+    ]
+  },
+  "comparison": [
+    {
+      "qid": "Q01",
+      "question": "What is the resolution for ERR-601 Rate Limit Exceeded in Cl",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 3,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q02",
+      "question": "What SDK error code is thrown when the DataStream publish ra",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q03",
+      "question": "What information must be included when completing the SF-CL-",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q04",
+      "question": "What change did amendment A-2025-02 introduce and what was t",
+      "baseline_hit": false,
+      "improved_hit": true,
+      "baseline_rank": null,
+      "improved_rank": 1,
+      "status": "Fixed"
+    },
+    {
+      "qid": "Q05",
+      "question": "What is the target first response time and update cadence fo",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q06",
+      "question": "How many weeks of parental leave does a Manager receive as p",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q07",
+      "question": "What is the deductible and processing time for a Vehicle Col",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 2,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q08",
+      "question": "Which pasta shapes are recommended for Carbonara sauce, and ",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q09",
+      "question": "What is CloudDesk's refund policy for new subscriptions?",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q10",
+      "question": "How many days does a party have to remedy a material breach ",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q11",
+      "question": "What is the minimum number of on-site days per week required",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    },
+    {
+      "qid": "Q12",
+      "question": "What form must an employee submit to raise a formal grievanc",
+      "baseline_hit": true,
+      "improved_hit": true,
+      "baseline_rank": 1,
+      "improved_rank": 1,
+      "status": "Hit (both)"
+    }
+  ],
+  "shipping_decision": {
+    "ship": true,
+    "hit_delta_pct": 8.3,
+    "latency_delta_ms": 0.3
+  }
+}

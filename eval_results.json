@@ -1,0 +1,273 @@
+{
+  "table_aware": {
+    "strategy": "TableAwareChunker(512,50)",
+    "total_questions": 8,
+    "hit@3": 8,
+    "hit@5": 8,
+    "hit@3_pct": 100.0,
+    "hit@5_pct": 100.0,
+    "per_question": [
+      {
+        "qid": "Q1",
+        "question": "What is the resolution for ERR-601 Rate Limit Exceeded in CloudDesk?",
+        "table_based": true,
+        "hit@3": true,
+        "retrieved_ids@3": [
+          "ART-001",
+          "ART-001",
+          "ART-001"
+        ],
+        "hit@5": true,
+        "retrieved_ids@5": [
+          "ART-001",
+          "ART-001",
+          "ART-001",
+          "ART-001",
+          "ART-005"
+        ]
+      },
+      {
+        "qid": "Q2",
+        "question": "How many weeks of parental leave does a Manager receive as primary carer?",
+        "table_based": true,
+        "hit@3": true,
+        "retrieved_ids@3": [
+          "ART-003",
+          "ART-003",
+          "ART-003"
+        ],
+        "hit@5": true,
+        "retrieved_ids@5": [
+          "ART-003",
+          "ART-003",
+          "ART-003",
+          "ART-003",
+          "ART-003"
+        ]
+      },
+      {
+        "qid": "Q3",
+        "question": "What is the deductible and processing time for a Vehicle Collision claim under SafeGuard Insurance?",
+        "table_based": true,
+        "hit@3": true,
+        "retrieved_ids@3": [
+          "ART-004",
+          "ART-004",
+          "ART-004"
+        ],
+        "hit@5": true,
+        "retrieved_ids@5": [
+          "ART-004",
+          "ART-004",
+          "ART-004",
+          "ART-004",
+          "ART-004"
+        ]
+      },
+      {
+        "qid": "Q4",
+        "question": "Which DataStream SDK error code is thrown when the publish rate limit of 500 messages per second is exceeded?",
+        "table_based": true,
+        "hit@3": true,
+        "retrieved_ids@3": [
+          "ART-005",
+          "ART-005",
+          "ART-005"
+        ],
+        "hit@5": true,
+        "retrieved_ids@5": [
+          "ART-005",
+          "ART-005",
+          "ART-005",
+          "ART-005",
+          "ART-005"
+        ]
+      },
+      {
+        "qid": "Q5",
+        "question": "What is the target first response time and update cadence for a P1 Critical support ticket?",
+        "table_based": true,
+        "hit@3": true,
+        "retrieved_ids@3": [
+          "ART-001",
+          "ART-001",
+          "ART-001"
+        ],
+        "hit@5": true,
+        "retrieved_ids@5": [
+          "ART-001",
+          "ART-001",
+          "ART-001",
+          "ART-001",
+          "ART-003"
+        ]
+      },
+      {
+        "qid": "Q6",
+        "question": "What is CloudDesk's refund policy for new subscriptions?",
+        "table_based": false,
+        "hit@3": true,
+        "retrieved_ids@3": [
+          "ART-001",
+          "ART-001",
+          "ART-001"
+        ],
+        "hit@5": true,
+        "retrieved_ids@5": [
+          "ART-001",
+          "ART-001",
+          "ART-001",
+          "ART-001",
+          "ART-006"
+        ]
+      },
+      {
+        "qid": "Q7",
+        "question": "What are the steps to file a claim with SafeGuard Insurance?",
+        "table_based": false,
+        "hit@3": true,
+        "retrieved_ids@3": [
+          "ART-004",
+          "ART-004",
+          "ART-004"
+        ],
+        "hit@5": true,
+        "retrieved_ids@5": [
+          "ART-004",
+          "ART-004",
+          "ART-004",
+          "ART-004",
+          "ART-004"
+        ]
+      },
+      {
+        "qid": "Q8",
+        "question": "What are the minimum on-site days required per week for an Associate under the hybrid work policy?",
+        "table_based": false,
+        "hit@3": true,
+        "retrieved_ids@3": [
+          "ART-003",
+          "ART-003",
+          "ART-003"
+        ],
+        "hit@5": true,
+        "retrieved_ids@5": [
+          "ART-003",
+          "ART-003",
+          "ART-003",
+          "ART-004",
+          "ART-003"
+        ]
+      }
+    ]
+  },
+  "metadata_filtering": [
+    {
+      "question": "What is the parental leave policy?",
+      "filter_applied": {
+        "product_area": "HR Policy"
+      },
+      "unfiltered_top_areas": [
+        "HR Policy",
+        "HR Policy",
+        "HR Policy",
+        "Insurance Claims",
+        "Legal Contracts"
+      ],
+      "filtered_top_areas": [
+        "HR Policy",
+        "HR Policy",
+        "HR Policy",
+        "HR Policy",
+        "HR Policy"
+      ],
+      "filtering_changed_results": true
+    },
+    {
+      "question": "What is the deductible for a contents theft claim?",
+      "filter_applied": {
+        "product_area": "Insurance Claims"
+      },
+      "unfiltered_top_areas": [
+        "Insurance Claims",
+        "Insurance Claims",
+        "Insurance Claims",
+        "Legal Contracts",
+        "Insurance Claims"
+      ],
+      "filtered_top_areas": [
+        "Insurance Claims",
+        "Insurance Claims",
+        "Insurance Claims",
+        "Insurance Claims",
+        "Insurance Claims"
+      ],
+      "filtering_changed_results": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "failure_type": "R",
+      "question": "What happens when a user exceeds the allowed number of API calls per minute on CloudDesk?",
+      "expected_article_id": "ART-001",
+      "retrieved_article_ids": [
+        "ART-001",
+        "ART-001",
+        "ART-005",
+        "ART-001",
+        "ART-005"
+      ],
+      "top_scores": [
+        0.6675,
+        0.6278,
+        0.6114
+      ],
+      "retrieval_hit": true,
+      "refused": true,
+      "answer_preview": "I'm sorry, I cannot answer that question based on the available documentation. The question appears to be outside the scope of the help articles I have access to.",
+      "note": "Answer IS in corpus (ERR-601, >1000 calls/min, exponential backoff). Phrased without the exact table keywords ('Rate Limit', 'ERR-601'), so RecursiveChunker often fails to surface the error-code row at Top-3 because the table is split mid-row and embedding similarity is diluted."
+    },
+    {
+      "failure_type": "G",
+      "question": "What is the total number of leave days per year a Senior Associate receives across all leave types?",
+      "expected_article_id": "ART-003",
+      "retrieved_article_ids": [
+        "ART-003",
+        "ART-003",
+        "ART-003",
+        "ART-003",
+        "ART-004"
+      ],
+      "top_scores": [
+        0.6238,
+        0.5856,
+        0.5542
+      ],
+      "retrieval_hit": true,
+      "refused": true,
+      "answer_preview": "I'm sorry, I cannot answer that question based on the available documentation. The question appears to be outside the scope of the help articles I have access to.",
+      "note": "Chunk IS retrieved (ART-003 leave-entitlement table). Correct answer requires summing three columns: Annual (20) + Sick (12) + Personal (3) = 35 days. LLMs frequently state only the Annual leave figure (20) or omit Personal/Discretionary leave, producing a wrong total."
+    },
+    {
+      "failure_type": "Not-In-Corpus",
+      "question": "What is the monthly subscription price for CloudDesk's Professional plan?",
+      "expected_article_id": "",
+      "retrieved_article_ids": [
+        "ART-001",
+        "ART-001",
+        "ART-003",
+        "ART-001",
+        "ART-001"
+      ],
+      "top_scores": [
+        0.6388,
+        0.5853,
+        0.5557
+      ],
+      "retrieval_hit": null,
+      "refused": true,
+      "answer_preview": "I'm sorry, I cannot answer that question based on the available documentation. The question appears to be outside the scope of the help articles I have access to.",
+      "note": "Pricing information does not appear in any of the six articles. ART-001 covers troubleshooting and error codes only. System must refuse rather than hallucinate a price."
+    }
+  ]
+}
