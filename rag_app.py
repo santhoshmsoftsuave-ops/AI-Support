@@ -17,7 +17,10 @@ from typing import List, Optional
 
 import chromadb
 import numpy as np
+from dotenv import load_dotenv
 from sentence_transformers import SentenceTransformer
+
+load_dotenv()
 
 # ---------------------------------------------------------------------------
 # Article Metadata Registry
